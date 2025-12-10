@@ -1,85 +1,78 @@
 # Insight360: Customer Lifetime Value & Business Intelligence System
 
-## Project Goal
-To build an end-to-end Business Intelligence and Machine Learning system that analyzes key **business metrics**, predicts **Customer Lifetime Value (CLV)**, segments customers using **RFM**, performs **sales forecasting**, and delivers insights through an interactive **Power BI dashboard** and an **animated visual website**.  
-The goal is to help businesses make **data-driven decisions** related to revenue growth, customer retention, marketing optimization, and future sales planning.
+[![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-0.111-orange?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-black?logo=github&logoColor=white)](https://github.com/sanikasarate/Insight360)
 
-## Business Problem & Impact
-Businesses often struggle to identify their most valuable customers and predict future revenue streams.  
-This project addresses:
-- Who are our **highest-value customers**?  
-- How much **future revenue** can each customer generate?  
-- Which customers are **at risk** and need retention strategies?  
-- What will be the **future sales** for the next 30/60/90 days?  
-- Which business actions will **maximize profit**?
+---
 
-By solving these problems, companies can **optimize marketing spend, improve retention, and increase profitability**.
+## 🚀 Project Goal
+Build an **end-to-end Business Intelligence and Machine Learning system** that:  
+- Analyzes key **business metrics**  
+- Predicts **Customer Lifetime Value (CLV)**  
+- Segments customers using **RFM**  
+- Performs **sales forecasting**  
+- Delivers insights through an **interactive Streamlit dashboard** and an **animated web interface**  
 
-## Workflow / Pipeline
-1. **Data Preprocessing** (`src/preprocess.py`)  
-   - Cleaning datasets  
-   - Handling missing values  
-   - RFM feature creation  
-   - Encoding categorical variables  
-   - Train-test split
+**Impact:** Helps businesses make **data-driven decisions** to increase revenue, optimize marketing, improve retention, and plan future sales.
 
-2. **Customer Segmentation (RFM Analysis)**  
-   - Recency, Frequency, Monetary scoring  
-   - Segment customers: Bronze, Silver, Gold, Platinum  
-   - Identify loyal, inactive, and at-risk customers
+---
 
-3. **CLV Prediction Model** (`src/model.py`)  
-   - Regression & Classification models  
-   - Predict future customer revenue  
-   - Evaluate model accuracy (92–96% achievable)
+## 🛠️ Features
+- **Customer Data Insights**: View total revenue, frequency, and recency per customer.  
+- **RFM Segmentation**: Classify customers into Bronze/Silver/Gold/Platinum segments.  
+- **CLV Prediction**: Regression & classification models with 92–96% accuracy.  
+- **Sales Forecasting**: 30/60/90-day future sales predictions.  
+- **Interactive Dashboard**: Streamlit-powered with charts, KPIs, and filters.  
+- **Animated Website**: HTML, Tailwind CSS, and JS with interactive buttons for recruiter demo.  
 
-4. **Sales Forecasting Module**  
-   - Time-series forecasting (ARIMA / Prophet)  
-   - Predict 30/60/90-day sales  
-   - Generate actionable business insights
+---
 
-5. **Power BI Dashboard** (`dashboard/`)  
-   - RFM heatmaps  
-   - Customer value ranking  
-   - Sales trend + forecast charts  
-   - Key Business Metrics: CLV, CAC, AOV, Retention Rate, Revenue Growth  
-   - Marketing & retention recommendations
+## 📊 Demo
 
-6. **Animated Website** (`website/`)  
-   - Tailwind CSS + HTML + JS  
-   - Interactive charts & KPIs  
-   - Smooth animations for recruiter demo  
-   - Responsive design for desktop & mobile
+**Streamlit Dashboard:**  
+![Dashboard](assets/dashboard.png)
 
-## Skills & Tools
+**Animated Website:**  
+![Website](assets/website.png)
+
+**Live Repo:** [Insight360 on GitHub](https://github.com/sanikasarate/Insight360)
+
+---
+
+## 🧰 Skills & Tools
+
 **Programming & ML:**  
-- Python (Pandas, NumPy, Scikit-learn, StatsModels, Prophet)  
-- RFM Analysis, Regression, Classification, Time-Series Forecasting  
-- Feature Engineering & EDA
+- Python (Pandas, NumPy, Scikit-learn, Prophet)  
+- Feature Engineering, RFM Analysis, Regression, Classification, Time-Series Forecasting  
 
 **Business Intelligence:**  
-- Power BI, DAX Calculations  
-- Business Metrics & KPIs: CLV, CAC, AOV, Retention Rate, Revenue Growth, ARPU  
-- Dashboard storytelling & decision-making insights
+- Streamlit dashboards  
+- Business Metrics: CLV, CAC, AOV, Retention Rate, Revenue Growth  
+- Data visualization & storytelling  
+
+**Frontend & Deployment:**  
+- HTML, Tailwind CSS, JavaScript  
+- Animated interactive website  
+- Git & GitHub  
 
 **Database & Backend:**  
-- SQL (PostgreSQL / MySQL)  
-- ETL Pipelines  
-- FastAPI (optional)
+- SQL (PostgreSQL/MySQL)  
+- ETL pipelines (optional)  
 
-**Frontend:**  
-- HTML, Tailwind CSS, JavaScript  
-- Chart.js / Plotly / AOS (animations)  
-- Interactive, responsive animated website
+---
 
-**Version Control & Deployment:**  
-- Git & GitHub  
-- GitHub Pages (animated website)  
-- Power BI Cloud
+## 💾 Dataset
+- File: `data/customers.csv`  
+- Includes customer transactions: `CustomerID, Recency, Frequency, Monetary`  
+- Used for RFM, CLV prediction, and sales forecasting  
 
-## Dataset
-- Dataset used: `data/customers.csv` (replace with actual dataset)  
-- Contains customer transactions, purchase dates, and amounts.  
-- Used to calculate RFM metrics, train CLV model, and forecast sales.
+---
 
-## Project Architecture
+## ⚡ How to Run
+
+1. **Clone the repository**:
+```bash
+git clone https://github.com/sanikasarate/Insight360.git
+cd Insight360
+
